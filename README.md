@@ -18,7 +18,7 @@ If the catapult fires farther, the cube should adjust its destination and timing
 
 Showcase your best skills in this exercise. This includes unit testing, YAGNI, KISS, dependency injection, git strategy, MVC, MVVM, MVP, Decision Tree, FSM, anything you are proud of. The goal is not to finish the case study, is to showcase your skills.
 
-<img width="1206" height="440" alt="image" src="https://github.com/user-attachments/assets/a8bf923e-5fb3-4dae-96fb-c9ae4e5b7c15" />
+<img width="832" height="307" alt="image" src="https://github.com/user-attachments/assets/f2bb8296-97cd-4dc2-ab17-7ff6605f2be1" />
 
 ---
 
